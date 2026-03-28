@@ -1,0 +1,66 @@
+/* General Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    padding: 0 20px;
+}
+
+/* Header */
+h1 {
+    text-align: center;
+    color: #333;
+    margin-top: 20px;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #fff;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #4CAF50;
+    color: white;
+}
+
+tr:nth-child(even) { background-color: #f2f2f2; }
+tr:hover { background-color: #ddd; }
+
+/* Form & Dropdowns */
+form {
+    margin-top: 20px;
+    text-align: center;
+}
+
+select {
+    padding: 5px 10px;
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #4CAF50;
+    margin: 0 5px;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Sort links */
+p.sort-links {
+    text-align: center;
+    margin-top: 15px;
+}
